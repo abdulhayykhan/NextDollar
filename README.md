@@ -27,7 +27,7 @@ when already present, enables still-image color scoring.
 
 ```text
 main.py                  solver entry point
-nextdollar/              agent package (tools, metrics, decision, creative)
+app/                     agent package (tools, metrics, decision, creative)
 evaluation/              independent evaluator and its reports
 ```
 
@@ -57,7 +57,7 @@ python3 main.py --dataset-dir ../dataset \
 
 # Per-case agent traces (JSONL) alongside the CSV
 python3 main.py --dataset-dir ../dataset --output ../output.csv \
-    --trace-dir /tmp/nextdollar-traces
+    --trace-dir /tmp/traces
 ```
 
 ## Evaluate
@@ -73,7 +73,7 @@ Current evaluator result: 496 PASS, 4 WARN, 0 FAIL out of 500 cases.
 
 ## Architecture
 
-- `nextdollar/tools.py`: evidence retrieval tools: brief lookup,
+- `app/tools.py`: evidence retrieval tools: brief lookup,
   scopes, deliveries, latest outcome/secondary snapshots at the cutoff,
   current ad limits, A/B arms, video segments. Outcome and secondary rows
   are cumulative snapshots, so the latest qualifying report on or before
@@ -84,11 +84,11 @@ Current evaluator result: 496 PASS, 4 WARN, 0 FAIL out of 500 cases.
   ad limit must be both reported and effective on or before `as_of`;
   a next-release limit effective after the cutoff does not authorize
   spend today.
-- `nextdollar/metrics.py`: candidate construction per eligible
+- `app/metrics.py`: candidate construction per eligible
   (scope, ad) pair, primary metric per objective
   (`cost_per_outcome`, `net_value`, `max_confirmed_outcomes`), secondary
   rate and limit check, binding cap (scope cap vs current ad limit).
-- `nextdollar/decision.py`: allocation. Base rule: rank
+- `app/decision.py`: allocation. Base rule: rank
   secondary-passing placements by primary efficiency and greedily fill to
   the binding cap. Request-stated special terms override it: full-budget
   reservations priced by signed finance terms, indivisible signed blocks,
@@ -102,13 +102,13 @@ Current evaluator result: 496 PASS, 4 WARN, 0 FAIL out of 500 cases.
   signed trafficking-handoff conditions for go-live variants, and
   signed placement sign-offs (artwork, copy, CTA and format) that clear
   only one supplied unit for a slot.
-- `nextdollar/creative.py`: completed A/B findings pooled only over
+- `app/creative.py`: completed A/B findings pooled only over
   eligible-scope arm deliveries, proposed tests with decision rules and
   budget/deadline feasibility, draft-question tests, peer-inspired ideas
   (borrowed only as tests, never as benchmarks), signed crop
   recommendations, and creative recommendations grounded in copy or the
   strongest video segment.
-- `nextdollar/agent.py`: plan assembly: allocations, decision
+- `app/agent.py`: plan assembly: allocations, decision
   metrics for every candidate considered, evidence references to the
   exact records relied on, and a rationale naming the funded placements,
   exclusions, pending results and unallocated balance.

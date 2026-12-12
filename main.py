@@ -22,7 +22,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from nextdollar import OUTPUT_COLUMNS, Dataset, plan_case, read_requests
+from app import OUTPUT_COLUMNS, Dataset, plan_case, read_requests
 
 
 def _compact(value):

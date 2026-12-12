@@ -23,9 +23,9 @@ from collections import defaultdict
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-from nextdollar import OUTPUT_COLUMNS, Dataset, read_requests
-from nextdollar.decision import parse_special_terms
-from nextdollar.metrics import build_candidates
+from app import OUTPUT_COLUMNS, Dataset, read_requests
+from app.decision import parse_special_terms
+from app.metrics import build_candidates
 
 JSON_COLUMNS = ["allocations_json", "decision_metrics_json",
                 "creative_recommendations_json", "comparisons_json",
