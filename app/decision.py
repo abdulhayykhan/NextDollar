@@ -17,6 +17,7 @@ import math
 import os
 import re
 import subprocess
+import sys
 
 from .metrics import efficiency_key, projected_outcomes
 
@@ -332,6 +333,8 @@ def _image_brightness(ds, media_path):
         data = result.stdout
         return sum(data) / len(data) if data else None
     except Exception:
+        print("warning: no image decoder available, still-image color "
+              f"cue for {media_path} does not score", file=sys.stderr)
         return None
 
 
@@ -469,6 +472,22 @@ def _green_fraction(ds, media_path):
         green = sum(1 for r, g, b in pixels if g > r + 10 and g > b + 5)
         return green / len(pixels)
     except Exception:
+        pass
+    try:
+        result = subprocess.run(
+            ["ffmpeg", "-v", "error", "-i", path, "-vf", "scale=64:64",
+             "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+            check=True, capture_output=True, timeout=10)
+        data = result.stdout
+        pixels = [(data[i], data[i + 1], data[i + 2])
+                  for i in range(0, len(data) - 2, 3)]
+        if not pixels:
+            return None
+        green = sum(1 for r, g, b in pixels if g > r + 10 and g > b + 5)
+        return green / len(pixels)
+    except Exception:
+        print("warning: no image decoder available, green coverage "
+              f"cue for {media_path} does not score", file=sys.stderr)
         return None
 
 

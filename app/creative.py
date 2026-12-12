@@ -15,7 +15,9 @@ _ANALYZED_TRIGGER = re.compile(
     r"comparison|completed test|finished test|a/b report|review the a/b|"
     r"credits? (?:one|a single|the)|credited|caused the|isolate|lift|"
     r"both arms|what can we claim|go live today|what can go live|"
-    r"credit to the translation|assigned-arm readout", re.I)
+    r"credit to the translation|assigned-arm readout|reconstruct|"
+    r"experiment delivery|which part of the gain|opening-line experiment",
+    re.I)
 _PROPOSED_TRIGGER = re.compile(
     r"propose|design a test|a/b design|recommend a .*test|follow-up|"
     r"testable|per arm|experiment|what would justify switching|"
@@ -173,12 +175,28 @@ def analyzed_comparisons(ds, req, candidates):
             [row.get("held_fixed") for row in eligible_rows],
             ("both arms shared", "design controls", "held fixed",
              "same eligible", "matched conditions", "shared"))
+        held_items = []
+        if held:
+            # "Both arms shared copy, CTA label, offer, and spend."
+            # becomes discrete items, matching the worked samples.
+            body = re.sub(r"^both arms shared\s+", "", held,
+                          flags=re.I).rstrip(".")
+            body = re.sub(r"^design controls,?\s*observed settings:\s*",
+                          "", body, flags=re.I)
+            body = re.sub(r"^design controls:\s*", "", body, flags=re.I)
+            held_items = [item.strip() for item in
+                          re.split(r",\s*(?:and\s+)?|\s+and\s+", body)
+                          if item.strip()]
+            held_items = [item for item in held_items
+                          if len(item.split()) <= 5]
+        if changed and varied and varied[0] == "primary copy":
+            varied = [_shorten(changed, 120)] + varied[1:]
         comparisons.append({
             "status": "analyzed",
             "comparison_id": test["comparison_id"],
             "arms": sorted(arms),
             "varied": varied or ["creative variant"],
-            "held_fixed": [held] if held else
+            "held_fixed": held_items or
                           ["audience", "placement", "offer"],
             "finding": " ".join(parts),
         })
@@ -458,10 +476,13 @@ def creative_recommendation(ds, req, allocations, candidates, terms=None):
         rec["source_id"] = segment["segment_report_id"]
     elif ad.get("ad_copy"):
         first = re.split(r"(?<=[.!?])\s+", ad["ad_copy"].strip())[0]
+        rec["element"] = "primary copy"
         rec["reference"] = _shorten(first, 120)
+        cta = (ad.get("cta") or "").strip()
+        cta_text = f"the “{cta}” CTA" if cta else "the current CTA"
         rec["proposed_change"] = (
-            "Test leading with the qualifying next step in the copy, "
-            "keeping the offer, CTA and destination unchanged.")
+            f"Test leading with “{_shorten(first, 90)}” and keeping "
+            f"{cta_text}, the offer and the destination unchanged.")
         rec["reason"] = ("The current copy is the control; isolate the "
                          "wording change so the result can be credited.")
         rec["source_id"] = cand["ad_id"]

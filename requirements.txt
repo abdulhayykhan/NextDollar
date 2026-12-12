@@ -1,0 +1,5 @@
+# Optional, for exact still-image color scoring reproduction.
+# The solver itself uses only the Python standard library. Without
+# Pillow, ffmpeg is used as a brightness fallback when present, and
+# color cues do not score when neither decoder is available.
+Pillow==10.2.0

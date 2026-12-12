@@ -9,7 +9,7 @@ evaluation.md and the token/cost report to usage_report.md.
 
 From the repository root, after generating output.csv:
 
-    python3 evaluation/main.py --dataset-dir ../dataset --output ../output.csv
+    python3 code/evaluation/main.py
 """
 from __future__ import annotations
 
@@ -61,13 +61,88 @@ def _report_dates(ds):
             dates[r["report_id"]] = r["reported_on"]
     for rows in ds.limits_by_pair.values():
         for r in rows:
-            dates[r["limit_id"]] = r["reported_on"]
+            # A limit cited as current must be reported and effective.
+            dates[r["limit_id"]] = max(r["reported_on"], r["effective_on"])
     for r in ds.ab_rows:
         dates[r["comparison_id"]] = r["reported_on"]
     for rows in ds.video_by_delivery.values():
         for r in rows:
             dates[r["segment_report_id"]] = r["reported_on"]
+    for delivery in ds.delivery_by_id.values():
+        dates[delivery["delivery_id"]] = delivery["delivery_date"]
     return dates
+
+
+def _case_source_ids(ds, req, scopes, candidates):
+    """Evidence IDs that genuinely belong to this case.
+
+    Ad catalog IDs are allowed for any ad in the same campaign, since
+    creative recommendations may cite a peer or reference ad from the
+    campaign catalog. Every other record must belong to this case, its
+    scopes, or deliveries inside those scopes.
+    """
+    allowed = {req["case_id"], req["campaign_id"]}
+    scope_ids = {s["scope_id"] for s in scopes}
+    allowed |= scope_ids
+    delivery_ids = set()
+    for scope_id in scope_ids:
+        for delivery in ds.deliveries_by_scope.get(scope_id, []):
+            delivery_ids.add(delivery["delivery_id"])
+    allowed |= delivery_ids
+    for delivery_id in delivery_ids:
+        for rows in (ds.outcomes_by_delivery.get(delivery_id, []),
+                     ds.secondary_by_delivery.get(delivery_id, []),
+                     ds.video_by_delivery.get(delivery_id, [])):
+            for row in rows:
+                allowed.add(row.get("report_id")
+                            or row.get("segment_report_id"))
+        for row in ds.ab_by_delivery.get(delivery_id, []):
+            allowed.add(row["comparison_id"])
+    for (scope_id, _ad_id), rows in ds.limits_by_pair.items():
+        if scope_id in scope_ids:
+            allowed |= {r["limit_id"] for r in rows}
+    allowed |= {ad_id for ad_id, ad in ds.ads.items()
+                if ad.get("campaign_id") == req["campaign_id"]}
+    allowed |= {c["ad_id"] for c in candidates}
+    return allowed
+
+
+def _independent_candidate_totals(ds, req, scope_id, ad_id):
+    """Recompute spend, outcomes, and secondary totals from raw indexes.
+
+    This is a second aggregation path that does not call the solver's
+    candidate builder, so a solver-side pooling bug cannot validate
+    itself. Retrieval still uses the dataset cutoff helpers, which the
+    test suite covers directly with synthetic future-dated reports.
+    """
+    spend = 0.0
+    outcomes = 0
+    outcome_pending = False
+    sec_num = 0
+    sec_den = 0
+    for delivery in ds.deliveries_for_scope(scope_id, req["as_of"]):
+        if delivery["ad_id"] != ad_id:
+            continue
+        spend += delivery["spend_usd"] or 0.0
+        outcome = ds.latest_outcome(
+            delivery["delivery_id"], req["success_event"], req["as_of"])
+        if outcome is not None:
+            if outcome["count"] is None:
+                outcome_pending = True
+            else:
+                outcomes += outcome["count"]
+        secondary = ds.latest_secondary(
+            delivery["delivery_id"], req["secondary_metric"], req["as_of"])
+        if secondary is not None and secondary["numerator"] is not None:
+            sec_num += secondary["numerator"]
+            sec_den += secondary["denominator"] or 0
+    return {
+        "spend": round(spend, 2),
+        "outcomes": None if outcome_pending else outcomes,
+        "sec_num": sec_num,
+        "sec_den": sec_den,
+        "sec_value": round(100.0 * sec_num / sec_den, 2) if sec_den else None,
+    }
 
 
 def evaluate(ds, requests, output_rows):
@@ -96,22 +171,40 @@ def evaluate(ds, requests, output_rows):
         eligible_scopes = {s["scope_id"] for s in scopes if s["eligible"]}
         terms = parse_special_terms(req)
 
-        # Decision checks.
+        # Decision checks. Malformed rows fail, they never crash.
         budget = float(req["budget_usd"])
-        allocated = sum(float(a["allocation_usd"])
-                        for a in parsed["allocations_json"])
-        unallocated = float(row["unallocated_budget_usd"])
+        allocations = []
+        for alloc in parsed["allocations_json"]:
+            try:
+                pair = (alloc["ad_variant_id"], alloc["scope"]["scope_id"])
+                amount = float(alloc["allocation_usd"])
+            except (KeyError, TypeError, ValueError):
+                problems.append(f"malformed allocation entry: {alloc!r}")
+                continue
+            allocations.append((pair, amount))
+        allocated = sum(amount for _pair, amount in allocations)
+        try:
+            unallocated = float(row["unallocated_budget_usd"])
+        except (TypeError, ValueError):
+            problems.append("unallocated_budget_usd is not numeric")
+            unallocated = 0.0
+        if unallocated < 0:
+            problems.append("negative unallocated budget")
         if abs(allocated + unallocated - budget) > 0.01:
             problems.append(
                 f"budget does not reconcile: {allocated:g} + "
                 f"{unallocated:g} != {budget:g}")
+        if not str(row.get("rationale") or "").strip():
+            problems.append("empty rationale")
         scope_totals = defaultdict(float)
+        pair_totals = defaultdict(float)
         shared_total = 0.0
-        for alloc in parsed["allocations_json"]:
-            pair = (alloc["ad_variant_id"], alloc["scope"]["scope_id"])
+        for pair, amount in allocations:
             cand = cand_by_pair.get(pair)
-            amount = float(alloc["allocation_usd"])
+            if amount <= 0:
+                problems.append(f"{pair} has a non-positive allocation")
             scope_totals[pair[1]] += amount
+            pair_totals[pair] += amount
             if terms.get("shared_cap_ads") and pair[0] in terms["shared_cap_ads"]:
                 shared_total += amount
             if pair[1] not in eligible_scopes:
@@ -119,8 +212,6 @@ def evaluate(ds, requests, output_rows):
             if cand is None:
                 problems.append(f"{pair} has no candidate evidence")
                 continue
-            if cand["cap"] is not None and amount > cand["cap"] + 0.01:
-                problems.append(f"{pair} exceeds its cap {cand['cap']:g}")
             if cand["meets_limit"] is False:
                 problems.append(f"{pair} funded despite failing the "
                                 "secondary limit")
@@ -128,6 +219,13 @@ def evaluate(ds, requests, output_rows):
                 problems.append(f"{pair} funded with pending secondary result")
             if cand["outcomes"] <= 0:
                 problems.append(f"{pair} funded with no qualifying outcomes")
+        for pair, total in pair_totals.items():
+            cand = cand_by_pair.get(pair)
+            if cand is not None and cand["cap"] is not None and \
+                    total > cand["cap"] + 0.01:
+                problems.append(
+                    f"{pair} total {total:g} exceeds its cap "
+                    f"{cand['cap']:g}")
         for scope in scopes:
             cap = scope["max_spend_usd"]
             if cap is not None and scope_totals[scope["scope_id"]] > cap + 0.01:
@@ -163,31 +261,108 @@ def evaluate(ds, requests, output_rows):
                 warnings.append("no allocation; budget left unallocated")
 
         # Reasoning checks: metrics recomputed from source reports.
+        metric_pairs = set()
+        if candidates and not parsed["decision_metrics_json"]:
+            problems.append("no decision metrics for candidate placements")
         for metric in parsed["decision_metrics_json"]:
-            pair = (metric["ad_variant_id"], metric["scope"]["scope_id"])
+            try:
+                pair = (metric["ad_variant_id"],
+                        metric["scope"]["scope_id"])
+                primary = metric["primary"]
+                secondary = metric["secondary"]
+                primary_value = primary["value"]
+                secondary_value = secondary["value"]
+                meets_limit = secondary["meets_limit"]
+            except (KeyError, TypeError):
+                problems.append(f"malformed decision metric: {metric!r}")
+                continue
+            metric_pairs.add(pair)
             cand = cand_by_pair.get(pair)
             if cand is None:
                 problems.append(f"metric for unknown candidate {pair}")
                 continue
-            if metric["primary"]["value"] != cand["primary_value"]:
-                # Reservation/signed-block plans report projected net.
-                if not (terms.get("reservation") or terms.get("signed_block")):
-                    problems.append(f"primary metric mismatch for {pair}")
-            if metric["secondary"]["value"] != cand["sec_value"]:
+            if primary.get("name") != cand["primary_name"] or \
+                    primary.get("unit") != cand["primary_unit"] or \
+                    primary.get("status") != cand["primary_status"]:
+                problems.append(f"primary metric fields mismatch for {pair}")
+            if secondary.get("name") != req["secondary_metric"] or \
+                    secondary.get("unit") != "percent" or \
+                    secondary.get("status") != cand["sec_status"] or \
+                    secondary.get("operator") != req["secondary_operator"]:
+                problems.append(
+                    f"secondary metric fields mismatch for {pair}")
+            expected_primary = cand["primary_value"]
+            if terms.get("reservation") and cand["contribution"] is not None \
+                    and cand["spend"]:
+                # Reservation plans report projected net at the full
+                # budget price; recompute it instead of exempting it.
+                import math
+                projected = math.floor(
+                    budget * cand["outcomes"] / cand["spend"])
+                incentive = float(req["incentive_cost_usd"] or 0)
+                expected_primary = round(
+                    projected * (cand["contribution"] - incentive)
+                    - budget, 2)
+            if primary_value != expected_primary:
+                problems.append(f"primary metric mismatch for {pair}")
+            if secondary_value != cand["sec_value"]:
                 problems.append(f"secondary metric mismatch for {pair}")
-            if metric["secondary"]["meets_limit"] != cand["meets_limit"]:
+            if meets_limit != cand["meets_limit"]:
                 problems.append(f"secondary limit check mismatch for {pair}")
+            if cand["sec_den"]:
+                if secondary.get("numerator") != cand["sec_num"] or \
+                        secondary.get("denominator") != cand["sec_den"]:
+                    problems.append(
+                        f"secondary numerator/denominator mismatch "
+                        f"for {pair}")
+            # Independent recomputation from raw delivery/report indexes.
+            totals = _independent_candidate_totals(
+                ds, req, pair[1], pair[0])
+            if metric.get("spend_usd") is not None and \
+                    float(metric["spend_usd"]) != totals["spend"]:
+                problems.append(
+                    f"independent spend mismatch for {pair}: "
+                    f"{metric['spend_usd']} != {totals['spend']}")
+            if metric.get("qualifying_outcomes") != totals["outcomes"]:
+                problems.append(
+                    f"independent outcome mismatch for {pair}: "
+                    f"{metric.get('qualifying_outcomes')} != "
+                    f"{totals['outcomes']}")
+            if secondary_value != totals["sec_value"]:
+                problems.append(
+                    f"independent secondary mismatch for {pair}: "
+                    f"{secondary_value} != {totals['sec_value']}")
+        for pair in pair_totals:
+            if pair not in metric_pairs:
+                problems.append(f"funded pair {pair} has no decision metric")
 
-        # Evidence checks: cited records exist and respect the cutoff.
+        # Evidence checks: cited records exist, belong to this case,
+        # are not duplicated, and respect the cutoff.
+        case_sources = _case_source_ids(ds, req, scopes, candidates)
+        if terms.get("reference_delivery"):
+            # A stated reference extract may be cited to reject it as a
+            # benchmark, even though the delivery belongs to another case.
+            case_sources.add(terms["reference_delivery"])
+        seen_refs = set()
         for ref in parsed["evidence_refs_json"]:
+            if not isinstance(ref, dict) or not ref.get("source_id"):
+                problems.append(f"malformed evidence ref: {ref!r}")
+                continue
             source_id = ref["source_id"]
+            if source_id in seen_refs:
+                problems.append(f"duplicate evidence source {source_id}")
+            seen_refs.add(source_id)
             if source_id not in known:
                 problems.append(f"evidence source {source_id} not in dataset")
+            elif source_id not in case_sources:
+                problems.append(
+                    f"evidence source {source_id} does not belong to "
+                    "this case")
             reported = report_dates.get(source_id)
             if reported and reported > req["as_of"]:
                 problems.append(
                     f"evidence {source_id} reported {reported} after cutoff")
-        if len(parsed["evidence_refs_json"]) < 3:
+        if len(seen_refs) < 3:
             warnings.append("thin evidence trail")
 
         # Creative / comparison structure.
@@ -253,7 +428,16 @@ def main(argv=None):
             "cutoff from eligible scopes, metrics recomputed from source "
             "reports, creative/comparison structure, and decision validity "
             "(eligibility, scope/ad/shared caps, budget reconciliation, "
-            "secondary limit). One verdict per scored case follows.\n\n")
+            "secondary limit). Metric totals are also recomputed through "
+            "a second aggregation path over the raw delivery and report "
+            "indexes, separate from the solver candidate builder. "
+            "Mutation tests in tests/ prove this evaluator catches "
+            "broken budgets, future evidence, ineligible allocations, "
+            "cap breaches, and wrong metric values. What it cannot "
+            "verify: hidden scoring labels, whether a bespoke request "
+            "instruction was interpreted as the client intended, the "
+            "visual truth of a creative claim, or interview quality. "
+            "One verdict per scored case follows.\n\n")
         fh.write(f"Summary: {counts['PASS']} PASS, {counts['WARN']} WARN, "
                  f"{counts['FAIL']} FAIL out of {len(verdicts)} cases.\n\n")
         for case_id, verdict, reasons in verdicts:

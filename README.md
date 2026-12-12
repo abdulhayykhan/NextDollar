@@ -20,23 +20,32 @@ media type and video-segment engagement, never from unsupported claims.
 
 ## Setup
 
-Python 3.10+; no required third-party dependencies. Pillow or ffmpeg,
-when already present, enables still-image color scoring.
+Python 3.10+; no required third-party dependencies. For exact
+still-image color scoring reproduction, install the pinned optional
+dependency with `pip install -r requirements.txt` (Pillow 10.2.0).
+Without Pillow, ffmpeg is used as a brightness fallback when present;
+measured across all 60 supplied stills, the two decoders differ by at
+most 1.2 gray levels of mean brightness. With neither decoder, color
+cues do not score and color-conditioned variant choices can differ.
 
 ## Repository layout
 
 ```text
 main.py                  solver entry point
 app/                     agent package (tools, metrics, decision, creative)
-evaluation/              independent evaluator and its reports
+evaluation/              evaluator and its reports
+tests/                   standard-library test suite
+requirements.txt         optional pinned Pillow for exact image scoring
 ```
 
-The HackerRank submission `code.zip` contains this same layout.
+The HackerRank submission `code.zip` contains this same layout, plus
+per-case agent traces under `traces/`.
 
 ## Reproduce `output.csv`
 
-The supplied dataset is not included in this repository. With `dataset/`
-placed beside this repository, run from the repository root:
+The supplied dataset is not included in this repository. With
+`dataset/` placed beside this repository, run from the repository
+root:
 
 ```bash
 python3 main.py --dataset-dir ../dataset --output ../output.csv
@@ -112,10 +121,15 @@ Current evaluator result: 496 PASS, 4 WARN, 0 FAIL out of 500 cases.
   metrics for every candidate considered, evidence references to the
   exact records relied on, and a rationale naming the funded placements,
   exclusions, pending results and unallocated balance.
-- `evaluation/main.py`: independent evaluator: header/coverage, budget
-  reconciliation, eligibility and caps, secondary limit, metrics
-  recomputed from source reports, evidence existence and cutoff,
-  creative/comparison structure.
+- `evaluation/main.py`: evaluator: header/coverage, budget
+  reconciliation, eligibility and pair/scope/shared caps, secondary
+  limit, metric fields and values, evidence existence, case
+  relevance, duplication and cutoff, creative/comparison structure.
+  Spend, outcome, and secondary totals are recomputed through a
+  second aggregation path over the raw delivery and report indexes,
+  separate from the solver candidate builder. It cannot verify
+  hidden labels, bespoke intent interpretation, or creative truth.
+- `tests/test_nextdollar.py`: standard-library test suite, see Tests.
 
 ## Comparisons
 
@@ -131,12 +145,58 @@ rollout allocations alone.
 
 ## Sample validation
 
-Against the 37 worked samples the solver reproduces all 37 allocation
-sets (59 entries with ad, scope and amount), all 37 unallocated balances,
-and all 270 decision-metric values (primary, secondary value/status and
-limit check), so 37/37 allocation sets and 270/270 metrics match.
+Against the 37 worked samples the solver reproduces all 59 allocation
+entries (ad, scope and amount), all 37 unallocated balances, and all 270
+decision-metric values (primary, secondary value/status and limit check).
 Allocation booking order matches in 36/37 cases; in the remaining case the
 same two placements are funded for the same amounts in efficiency order.
+
+## Tests
+
+Standard library only, from the code root or repository root:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+The suite covers the `as_of` cutoff with synthetic future-dated
+reports, pending versus measured zero, future-effective ad limits,
+exact sample agreement (37 allocation sets, 270 decision metrics, 37
+unallocated balances), budget reconciliation, eligibility, caps and
+secondary limits over all 500 scored plans, and evaluator mutation
+checks proving the evaluator catches broken budgets, future evidence,
+ineligible allocations, split-allocation cap breaches, duplicate or
+malformed evidence, and wrong metric values. Dataset-dependent tests
+locate the supplied dataset through `NEXTDOLLAR_DATASET`, `./dataset`,
+or `../dataset`, and skip with a clear message in a bare clone.
+
+## Design decisions
+
+- **Deterministic agent, no runtime model.** The decision rules are
+  fully determined by the brief, scopes, settled reports, limits, and
+  stated request terms, so a model call would add cost, latency, and
+  nondeterminism without adding evidence. The agent behavior is in
+  the tool use: retrieve evidence at the cutoff, build candidates,
+  check the secondary limit, allocate, recommend creative and tests,
+  and cite every record relied on. Coding-assistant usage during
+  development is recorded in the transcript, not hidden.
+- **Greedy allocation by efficiency.** Placements passing the
+  secondary limit are ranked by primary efficiency and filled to the
+  binding cap. This matches the worked samples exactly and keeps
+  every funded dollar explainable. It is not a global optimizer: a
+  knapsack-style search could occasionally fund a different mix, but
+  it would break sample agreement and make rationales harder to
+  defend placement by placement.
+- **Leave budget unallocated when evidence does not support spend.**
+  Pending secondary results, failed limits, blocked artwork, and
+  non-positive projected net value all block funding. Forcing spend
+  to exhaust a budget would contradict the client objective.
+- **Stated terms override the base rule.** Signed finance terms,
+  placement sign-offs, trafficking handoffs, fixed booking options,
+  and similar client instructions in the request or limit notes are
+  treated as constraints, not hints. This is the largest and most
+  bespoke part of the code, and the main overfitting risk, which is
+  why sample agreement and mutation tests guard it.
 
 ## Costs and nondeterminism
 
