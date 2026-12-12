@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+dataset/
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+log.txt
+agent-trace/
+code/traces/
