@@ -23,40 +23,53 @@ media type and video-segment engagement, never from unsupported claims.
 Python 3.10+; no required third-party dependencies. Pillow or ffmpeg,
 when already present, enables still-image color scoring.
 
-## Reproduce `output.csv`
+## Repository layout
 
-From the repository root, with the supplied `dataset/` in place:
-
-```bash
-python3 code/main.py
+```text
+main.py                  solver entry point
+nextdollar/              agent package (tools, metrics, decision, creative)
+evaluation/              independent evaluator and its reports
 ```
 
-This writes `output.csv` at the repository root (500 rows, exact required
-header, compact single-line JSON, UTF-8 with LF endings).
+The HackerRank submission `code.zip` contains this same layout.
+
+## Reproduce `output.csv`
+
+The supplied dataset is not included in this repository. With `dataset/`
+placed beside this repository, run from the repository root:
+
+```bash
+python3 main.py --dataset-dir ../dataset --output ../output.csv
+```
+
+If `dataset/` is placed in the repository root instead, plain
+`python3 main.py` works with the defaults. Either way the output has
+500 rows, the exact required header, compact single-line JSON, and
+UTF-8 with LF endings.
 
 Useful variants:
 
 ```bash
 # Worked-sample check
-python3 code/main.py --input dataset/sample_marketing_requests.csv \
+python3 main.py --dataset-dir ../dataset \
+    --input ../dataset/sample_marketing_requests.csv \
     --output /tmp/sample_output_generated.csv
 
-# Clean code.zip extract, dataset beside the extract
-python3 main.py --dataset-dir ../dataset --output ../output.csv
-
 # Per-case agent traces (JSONL) alongside the CSV
-python3 code/main.py --trace-dir traces
+python3 main.py --dataset-dir ../dataset --output ../output.csv \
+    --trace-dir /tmp/nextdollar-traces
 ```
 
 ## Evaluate
 
 ```bash
-python3 code/evaluation/main.py
+python3 evaluation/main.py --dataset-dir ../dataset --output ../output.csv
 ```
 
-Writes `code/evaluation/evaluation.md` (one PASS/WARN/FAIL verdict per
-scored case with reasons) and `code/evaluation/usage_report.md`
+Writes `evaluation/evaluation.md` (one PASS/WARN/FAIL verdict per
+scored case with reasons) and `evaluation/usage_report.md`
 (model calls, tokens and cost for the final run: 0 / 0 / $0).
+Current evaluator result: 496 PASS, 4 WARN, 0 FAIL out of 500 cases.
 
 ## Architecture
 
@@ -118,9 +131,10 @@ rollout allocations alone.
 
 ## Sample validation
 
-Against the 37 worked samples the solver reproduces all 59 allocation
-entries (ad, scope and amount), all 37 unallocated balances, and all 270
-decision-metric values (primary, secondary value/status and limit check).
+Against the 37 worked samples the solver reproduces all 37 allocation
+sets (59 entries with ad, scope and amount), all 37 unallocated balances,
+and all 270 decision-metric values (primary, secondary value/status and
+limit check), so 37/37 allocation sets and 270/270 metrics match.
 Allocation booking order matches in 36/37 cases; in the remaining case the
 same two placements are funded for the same amounts in efficiency order.
 

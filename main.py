@@ -3,13 +3,13 @@
 
 From the repository root:
 
-    python3 code/main.py
+    python3 main.py --dataset-dir ../dataset --output ../output.csv
 
 Optional arguments support the sample set and a clean code.zip extract:
 
-    python3 code/main.py --input dataset/sample_marketing_requests.csv \
+    python3 main.py --dataset-dir ../dataset \
+        --input ../dataset/sample_marketing_requests.csv \
         --output /tmp/sample_output_generated.csv
-    python3 main.py --dataset-dir ../dataset --output ../output.csv
 """
 from __future__ import annotations
 

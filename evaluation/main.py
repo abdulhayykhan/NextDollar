@@ -9,7 +9,7 @@ evaluation.md and the token/cost report to usage_report.md.
 
 From the repository root, after generating output.csv:
 
-    python3 code/evaluation/main.py
+    python3 evaluation/main.py --dataset-dir ../dataset --output ../output.csv
 """
 from __future__ import annotations
 
