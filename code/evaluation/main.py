@@ -257,7 +257,7 @@ def main(argv=None):
         fh.write(f"Summary: {counts['PASS']} PASS, {counts['WARN']} WARN, "
                  f"{counts['FAIL']} FAIL out of {len(verdicts)} cases.\n\n")
         for case_id, verdict, reasons in verdicts:
-            fh.write(f"- `{case_id}` — **{verdict}**: "
+            fh.write(f"- `{case_id}`: **{verdict}**: "
                      + "; ".join(reasons) + "\n")
     runtime = args.solver_runtime_seconds
     with open(os.path.join(args.report_dir, "usage_report.md"), "w",

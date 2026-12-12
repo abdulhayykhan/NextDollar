@@ -4,503 +4,503 @@ Evaluator checks per case: evidence retrieval at the `as_of` cutoff from eligibl
 
 Summary: 496 PASS, 4 WARN, 0 FAIL out of 500 cases.
 
-- `case_36` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_37` — **PASS**: 2 allocation(s), $100 allocated / $30 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_38` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_41` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_43` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_44` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_46` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_47` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_48` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_49` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_50` — **PASS**: 2 allocation(s), $115 allocated / $51 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_52` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_54` — **PASS**: 1 allocation(s), $150 allocated / $10 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_55` — **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_57` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_58` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_59` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_60` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_61` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_62` — **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_63` — **PASS**: 1 allocation(s), $131 allocated / $14 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_64` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_65` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_67` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_68` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_70` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_71` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_72` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_73` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_74` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_75` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_76` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_77` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_78` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_80` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_81` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_82` — **PASS**: 2 allocation(s), $110 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_83` — **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_85` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_86` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_87` — **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_88` — **PASS**: 2 allocation(s), $149 allocated / $17 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_89` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_90` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_91` — **PASS**: 2 allocation(s), $147 allocated / $27 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_93` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_94` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_99` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_100` — **PASS**: 2 allocation(s), $160 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_101` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_102` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_103` — **PASS**: 1 allocation(s), $108 allocated / $22 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_106` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_107` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_109` — **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_111` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_112` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_113` — **PASS**: 2 allocation(s), $109 allocated / $65 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_114` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_115` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_116` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_117` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_118` — **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_119` — **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_121` — **PASS**: 2 allocation(s), $122 allocated / $62 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_122` — **PASS**: 2 allocation(s), $139 allocated / $37 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_123` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_124` — **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_126` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_127` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_128` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_129` — **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_131` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_132` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_133` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_134` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_135` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_138` — **PASS**: 2 allocation(s), $135 allocated / $46 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_139` — **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_140` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_141` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_142` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_143` — **PASS**: 2 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_145` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_147` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_148` — **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_149` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_150` — **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_151` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_152` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_153` — **PASS**: 2 allocation(s), $153 allocated / $43 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_155` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_156` — **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_157` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_158` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_160` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_161` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_162` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_164` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_165` — **PASS**: 2 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_166` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_168` — **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_169` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_170` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_171` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_172` — **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_173` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_175` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_176` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_177` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_178` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_179` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_180` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_182` — **PASS**: 2 allocation(s), $133 allocated / $63 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_183` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_184` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_188` — **PASS**: 1 allocation(s), $118 allocated / $32 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_189` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_190` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_191` — **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_192` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_193` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_195` — **PASS**: 2 allocation(s), $150 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_196` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_197` — **PASS**: 1 allocation(s), $142 allocated / $13 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_198` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_199` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_200` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_201` — **PASS**: 2 allocation(s), $115 allocated / $45 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_202` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_205` — **PASS**: 2 allocation(s), $140 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_207` — **PASS**: 2 allocation(s), $105 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_208` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_209` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_210` — **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_211` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_212` — **PASS**: 2 allocation(s), $112 allocated / $43 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_213` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_214` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_215` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_216` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_217` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_218` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_219` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_221` — **PASS**: 2 allocation(s), $115 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_222` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_224` — **PASS**: 2 allocation(s), $120 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_225` — **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_226` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_227` — **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_228` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_229` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_231` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_232` — **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_233` — **PASS**: 2 allocation(s), $171 allocated / $44 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_234` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_235` — **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_236` — **PASS**: 1 allocation(s), $105 allocated / $25 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_237` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_238` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_240` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_241` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_242` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_243` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_244` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_245` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_246` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_247` — **PASS**: 1 allocation(s), $107 allocated / $13 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_249` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_250` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_251` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_253` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_254` — **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_255` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_256` — **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_257` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_258` — **PASS**: 2 allocation(s), $105 allocated / $35 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_260` — **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_261` — **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_263` — **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_264` — **PASS**: 2 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_265` — **PASS**: 2 allocation(s), $110 allocated / $40 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_266` — **PASS**: 2 allocation(s), $100 allocated / $30 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_267` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_268` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_270` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_272` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_273` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_274` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_275` — **PASS**: 1 allocation(s), $130 allocated / $25 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_276` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_277` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_281` — **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_282` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_283` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_285` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_287` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_288` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_289` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_290` — **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_291` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_293` — **PASS**: 2 allocation(s), $120 allocated / $0 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_294` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_295` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_296` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_297` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_298` — **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_299` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_300` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_302` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_303` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_304` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_305` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_306` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_307` — **PASS**: 1 allocation(s), $151 allocated / $9 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_308` — **PASS**: 1 allocation(s), $112 allocated / $8 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_309` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_311` — **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_312` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_313` — **PASS**: 2 allocation(s), $160 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_314` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_315` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_316` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 3 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_317` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_318` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_319` — **PASS**: 2 allocation(s), $155 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_320` — **PASS**: 2 allocation(s), $140 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_322` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_323` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_325` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_326` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_327` — **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_328` — **PASS**: 2 allocation(s), $150 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_329` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_330` — **PASS**: 2 allocation(s), $102 allocated / $33 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_331` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_332` — **PASS**: 2 allocation(s), $105 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_333` — **PASS**: 2 allocation(s), $135 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_334` — **PASS**: 2 allocation(s), $102 allocated / $33 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_335` — **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_336` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_337` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_339` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_340` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_342` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_343` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_346` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_347` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_348` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_349` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_350` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_351` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_352` — **PASS**: 2 allocation(s), $144 allocated / $71 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_353` — **PASS**: 2 allocation(s), $105 allocated / $35 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_354` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_355` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_358` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_359` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_360` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_361` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_362` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_364` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_365` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_366` — **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_367` — **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_370` — **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_371` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_372` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_374` — **PASS**: 2 allocation(s), $170 allocated / $37 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_375` — **PASS**: 2 allocation(s), $130 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_376` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_377` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_378` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_379` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_380` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_382` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_383` — **PASS**: 2 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_384` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_385` — **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_386` — **PASS**: 2 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_387` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_388` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_389` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_390` — **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_391` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_392` — **PASS**: 2 allocation(s), $125 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_393` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_394` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_395` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_396` — **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_397` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_398` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_399` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_400` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_401` — **PASS**: 2 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_402` — **PASS**: 2 allocation(s), $135 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_404` — **PASS**: 2 allocation(s), $145 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_406` — **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_407` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_408` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_409` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_411` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_412` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_413` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_414` — **PASS**: 2 allocation(s), $143 allocated / $41 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_415` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_416` — **PASS**: 2 allocation(s), $125 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_417` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_418` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_419` — **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_421` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_422` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_423` — **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_424` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_425` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_426` — **PASS**: 2 allocation(s), $135 allocated / $46 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_427` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_429` — **WARN**: no allocation; every candidate fails the secondary limit
-- `case_430` — **PASS**: 2 allocation(s), $107 allocated / $38 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_431` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_432` — **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_433` — **PASS**: 1 allocation(s), $110 allocated / $30 unallocated, 1 candidate metrics, 6 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_434` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_435` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_436` — **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_437` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_438` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_440` — **PASS**: 1 allocation(s), $138 allocated / $7 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_441` — **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_442` — **PASS**: 2 allocation(s), $100 allocated / $20 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_443` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_444` — **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_446` — **PASS**: 2 allocation(s), $122 allocated / $54 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_447` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_448` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_449` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_450` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_451` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_452` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_453` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_454` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_455` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_456` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_457` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_458` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_459` — **PASS**: 1 allocation(s), $110 allocated / $30 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_460` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_461` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_462` — **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_463` — **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_464` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_465` — **PASS**: 2 allocation(s), $145 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_466` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_467` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_468` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_469` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_470` — **WARN**: no allocation; neither full-budget reservation has positive projected net value
-- `case_471` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_472` — **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_473` — **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_474` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_477` — **PASS**: 1 allocation(s), $116 allocated / $14 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_479` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_480` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_481` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_482` — **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_483` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_484` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_485` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_486` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_487` — **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_488` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_490` — **PASS**: 2 allocation(s), $163 allocated / $41 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_491` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_492` — **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_494` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_495` — **PASS**: 2 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_497` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_498` — **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_499` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_500` — **PASS**: 2 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_501` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_502` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_503` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_505` — **PASS**: 2 allocation(s), $110 allocated / $40 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_507` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_510` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_512` — **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_513` — **WARN**: no allocation; the placement-sign-off variant fails the secondary limit and the other unit is not cleared for this slot
-- `case_514` — **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_515` — **PASS**: 2 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_516` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_517` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_518` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_519` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 3 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_520` — **PASS**: 1 allocation(s), $123 allocated / $7 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_521` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_522` — **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_523` — **PASS**: 2 allocation(s), $105 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_525` — **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_526` — **PASS**: 2 allocation(s), $100 allocated / $30 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_528` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_529` — **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_531` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_532` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_533` — **PASS**: 2 allocation(s), $150 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_534` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_535` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_536` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_537` — **PASS**: 2 allocation(s), $100 allocated / $30 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_538` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_539` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_541` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_542` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_543` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_544` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_545` — **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_546` — **PASS**: 2 allocation(s), $107 allocated / $38 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_547` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_548` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_550` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_551` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_552` — **PASS**: 2 allocation(s), $105 allocated / $35 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_553` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_554` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_555` — **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_556` — **PASS**: 2 allocation(s), $107 allocated / $38 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_557` — **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_559` — **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_561` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_562` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_565` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_567` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_568` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_569` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_570` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_571` — **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_572` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_573` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_574` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_575` — **PASS**: 2 allocation(s), $110 allocated / $40 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_576` — **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_577` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_578` — **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_579` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_580` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_581` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_582` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_584` — **PASS**: 2 allocation(s), $115 allocated / $45 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_585` — **PASS**: 2 allocation(s), $110 allocated / $40 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_586` — **PASS**: 1 allocation(s), $139 allocated / $16 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_587` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_588` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_589` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_590` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_591` — **PASS**: 2 allocation(s), $112 allocated / $43 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_592` — **PASS**: 2 allocation(s), $147 allocated / $57 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_593` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_595` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_596` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_597` — **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_598` — **PASS**: 2 allocation(s), $142 allocated / $65 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_599` — **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_600` — **PASS**: 2 allocation(s), $130 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_601` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_602` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_603` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_604` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_605` — **PASS**: 2 allocation(s), $107 allocated / $38 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_606` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_607` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_608` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_609` — **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_610` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_611` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_612` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_613` — **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_614` — **PASS**: 1 allocation(s), $116 allocated / $19 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_617` — **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_618` — **PASS**: 2 allocation(s), $160 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_619` — **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_620` — **PASS**: 2 allocation(s), $105 allocated / $35 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_621` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_622` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_624` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_625` — **PASS**: 1 allocation(s), $128 allocated / $27 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_626` — **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_627` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_628` — **PASS**: 2 allocation(s), $150 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_629` — **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_631` — **PASS**: 2 allocation(s), $130 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_632` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_634` — **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_635` — **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_638` — **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_639` — **WARN**: no allocation; full image shows another store address and no crop/alternate artwork is approved
-- `case_640` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_641` — **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_642` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
-- `case_643` — **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_36`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_37`: **PASS**: 2 allocation(s), $100 allocated / $30 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_38`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_41`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_43`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_44`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_46`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_47`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_48`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_49`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_50`: **PASS**: 2 allocation(s), $115 allocated / $51 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_52`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_54`: **PASS**: 1 allocation(s), $150 allocated / $10 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_55`: **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_57`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_58`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_59`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_60`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_61`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_62`: **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_63`: **PASS**: 1 allocation(s), $131 allocated / $14 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_64`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_65`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_67`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_68`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_70`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_71`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_72`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_73`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_74`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_75`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_76`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_77`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_78`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_80`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_81`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_82`: **PASS**: 2 allocation(s), $110 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_83`: **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_85`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_86`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_87`: **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_88`: **PASS**: 2 allocation(s), $149 allocated / $17 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_89`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_90`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_91`: **PASS**: 2 allocation(s), $147 allocated / $27 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_93`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_94`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_99`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_100`: **PASS**: 2 allocation(s), $160 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_101`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_102`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_103`: **PASS**: 1 allocation(s), $108 allocated / $22 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_106`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_107`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_109`: **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_111`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_112`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_113`: **PASS**: 2 allocation(s), $109 allocated / $65 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_114`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_115`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_116`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_117`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_118`: **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_119`: **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_121`: **PASS**: 2 allocation(s), $122 allocated / $62 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_122`: **PASS**: 2 allocation(s), $139 allocated / $37 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_123`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_124`: **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_126`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_127`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_128`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_129`: **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_131`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_132`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_133`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_134`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_135`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_138`: **PASS**: 2 allocation(s), $135 allocated / $46 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_139`: **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_140`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_141`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_142`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_143`: **PASS**: 2 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_145`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_147`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_148`: **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_149`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_150`: **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_151`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_152`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_153`: **PASS**: 2 allocation(s), $153 allocated / $43 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_155`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_156`: **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_157`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_158`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_160`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_161`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_162`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_164`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_165`: **PASS**: 2 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_166`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_168`: **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_169`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_170`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_171`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_172`: **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_173`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_175`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_176`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_177`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_178`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_179`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_180`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_182`: **PASS**: 2 allocation(s), $133 allocated / $63 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_183`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_184`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_188`: **PASS**: 1 allocation(s), $118 allocated / $32 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_189`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_190`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_191`: **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_192`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_193`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_195`: **PASS**: 2 allocation(s), $150 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_196`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_197`: **PASS**: 1 allocation(s), $142 allocated / $13 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_198`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_199`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_200`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_201`: **PASS**: 2 allocation(s), $115 allocated / $45 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_202`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_205`: **PASS**: 2 allocation(s), $140 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_207`: **PASS**: 2 allocation(s), $105 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_208`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_209`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_210`: **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_211`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_212`: **PASS**: 2 allocation(s), $112 allocated / $43 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_213`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_214`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_215`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_216`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_217`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_218`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_219`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_221`: **PASS**: 2 allocation(s), $115 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_222`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_224`: **PASS**: 2 allocation(s), $120 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_225`: **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_226`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_227`: **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_228`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_229`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_231`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_232`: **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_233`: **PASS**: 2 allocation(s), $171 allocated / $44 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_234`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_235`: **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_236`: **PASS**: 1 allocation(s), $105 allocated / $25 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_237`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_238`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_240`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_241`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_242`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_243`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_244`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_245`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_246`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_247`: **PASS**: 1 allocation(s), $107 allocated / $13 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_249`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_250`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_251`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_253`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_254`: **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_255`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_256`: **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_257`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_258`: **PASS**: 2 allocation(s), $105 allocated / $35 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_260`: **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_261`: **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_263`: **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_264`: **PASS**: 2 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_265`: **PASS**: 2 allocation(s), $110 allocated / $40 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_266`: **PASS**: 2 allocation(s), $100 allocated / $30 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_267`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_268`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_270`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_272`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_273`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_274`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_275`: **PASS**: 1 allocation(s), $130 allocated / $25 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_276`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_277`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_281`: **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_282`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_283`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_285`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_287`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_288`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_289`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_290`: **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_291`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_293`: **PASS**: 2 allocation(s), $120 allocated / $0 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_294`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_295`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_296`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_297`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_298`: **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_299`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_300`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_302`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_303`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_304`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_305`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_306`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_307`: **PASS**: 1 allocation(s), $151 allocated / $9 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_308`: **PASS**: 1 allocation(s), $112 allocated / $8 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_309`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_311`: **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_312`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_313`: **PASS**: 2 allocation(s), $160 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_314`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_315`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_316`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 3 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_317`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_318`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_319`: **PASS**: 2 allocation(s), $155 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_320`: **PASS**: 2 allocation(s), $140 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_322`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_323`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_325`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_326`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_327`: **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_328`: **PASS**: 2 allocation(s), $150 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_329`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_330`: **PASS**: 2 allocation(s), $102 allocated / $33 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_331`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_332`: **PASS**: 2 allocation(s), $105 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_333`: **PASS**: 2 allocation(s), $135 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_334`: **PASS**: 2 allocation(s), $102 allocated / $33 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_335`: **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_336`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_337`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_339`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_340`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_342`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_343`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_346`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_347`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_348`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_349`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_350`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_351`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_352`: **PASS**: 2 allocation(s), $144 allocated / $71 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_353`: **PASS**: 2 allocation(s), $105 allocated / $35 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_354`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_355`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_358`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_359`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_360`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_361`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_362`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_364`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_365`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_366`: **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_367`: **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_370`: **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_371`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_372`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_374`: **PASS**: 2 allocation(s), $170 allocated / $37 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_375`: **PASS**: 2 allocation(s), $130 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_376`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_377`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_378`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_379`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_380`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_382`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_383`: **PASS**: 2 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_384`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_385`: **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_386`: **PASS**: 2 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_387`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_388`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_389`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_390`: **PASS**: 1 allocation(s), $75 allocated / $75 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_391`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_392`: **PASS**: 2 allocation(s), $125 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_393`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_394`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_395`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_396`: **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_397`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_398`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_399`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_400`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_401`: **PASS**: 2 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_402`: **PASS**: 2 allocation(s), $135 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_404`: **PASS**: 2 allocation(s), $145 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_406`: **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_407`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_408`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_409`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_411`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_412`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_413`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_414`: **PASS**: 2 allocation(s), $143 allocated / $41 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_415`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_416`: **PASS**: 2 allocation(s), $125 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_417`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_418`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_419`: **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_421`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_422`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_423`: **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_424`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_425`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_426`: **PASS**: 2 allocation(s), $135 allocated / $46 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_427`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_429`: **WARN**: no allocation; every candidate fails the secondary limit
+- `case_430`: **PASS**: 2 allocation(s), $107 allocated / $38 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_431`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_432`: **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_433`: **PASS**: 1 allocation(s), $110 allocated / $30 unallocated, 1 candidate metrics, 6 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_434`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_435`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_436`: **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_437`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_438`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_440`: **PASS**: 1 allocation(s), $138 allocated / $7 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_441`: **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_442`: **PASS**: 2 allocation(s), $100 allocated / $20 unallocated, 3 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_443`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_444`: **PASS**: 2 allocation(s), $95 allocated / $25 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_446`: **PASS**: 2 allocation(s), $122 allocated / $54 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_447`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_448`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_449`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_450`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_451`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_452`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_453`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_454`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_455`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_456`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_457`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_458`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_459`: **PASS**: 1 allocation(s), $110 allocated / $30 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_460`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_461`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_462`: **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_463`: **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_464`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_465`: **PASS**: 2 allocation(s), $145 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_466`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_467`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_468`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_469`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_470`: **WARN**: no allocation; neither full-budget reservation has positive projected net value
+- `case_471`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_472`: **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_473`: **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_474`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_477`: **PASS**: 1 allocation(s), $116 allocated / $14 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_479`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_480`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_481`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_482`: **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_483`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_484`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_485`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_486`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_487`: **PASS**: 1 allocation(s), $60 allocated / $60 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_488`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_490`: **PASS**: 2 allocation(s), $163 allocated / $41 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_491`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_492`: **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_494`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_495`: **PASS**: 2 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_497`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_498`: **PASS**: 1 allocation(s), $72 allocated / $73 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_499`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_500`: **PASS**: 2 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_501`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_502`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_503`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_505`: **PASS**: 2 allocation(s), $110 allocated / $40 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_507`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_510`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_512`: **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_513`: **WARN**: no allocation; the placement-sign-off variant fails the secondary limit and the other unit is not cleared for this slot
+- `case_514`: **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_515`: **PASS**: 2 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_516`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_517`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_518`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_519`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 3 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_520`: **PASS**: 1 allocation(s), $123 allocated / $7 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_521`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_522`: **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_523`: **PASS**: 2 allocation(s), $105 allocated / $15 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_525`: **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_526`: **PASS**: 2 allocation(s), $100 allocated / $30 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_528`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_529`: **PASS**: 2 allocation(s), $97 allocated / $28 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_531`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_532`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_533`: **PASS**: 2 allocation(s), $150 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_534`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_535`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_536`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_537`: **PASS**: 2 allocation(s), $100 allocated / $30 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_538`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_539`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_541`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_542`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_543`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_544`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_545`: **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_546`: **PASS**: 2 allocation(s), $107 allocated / $38 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_547`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_548`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_550`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_551`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_552`: **PASS**: 2 allocation(s), $105 allocated / $35 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_553`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_554`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_555`: **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_556`: **PASS**: 2 allocation(s), $107 allocated / $38 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_557`: **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_559`: **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_561`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_562`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_565`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_567`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_568`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_569`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_570`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_571`: **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_572`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_573`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_574`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_575`: **PASS**: 2 allocation(s), $110 allocated / $40 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_576`: **PASS**: 1 allocation(s), $67 allocated / $68 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_577`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_578`: **PASS**: 1 allocation(s), $70 allocated / $70 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_579`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_580`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_581`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_582`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_584`: **PASS**: 2 allocation(s), $115 allocated / $45 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_585`: **PASS**: 2 allocation(s), $110 allocated / $40 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_586`: **PASS**: 1 allocation(s), $139 allocated / $16 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_587`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_588`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_589`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_590`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_591`: **PASS**: 2 allocation(s), $112 allocated / $43 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_592`: **PASS**: 2 allocation(s), $147 allocated / $57 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_593`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_595`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_596`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_597`: **PASS**: 1 allocation(s), $62 allocated / $63 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_598`: **PASS**: 2 allocation(s), $142 allocated / $65 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_599`: **PASS**: 1 allocation(s), $135 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_600`: **PASS**: 2 allocation(s), $130 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_601`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_602`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_603`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_604`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_605`: **PASS**: 2 allocation(s), $107 allocated / $38 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_606`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_607`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_608`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_609`: **PASS**: 1 allocation(s), $65 allocated / $65 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_610`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_611`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 4 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_612`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_613`: **PASS**: 1 allocation(s), $145 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_614`: **PASS**: 1 allocation(s), $116 allocated / $19 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_617`: **PASS**: 1 allocation(s), $125 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_618`: **PASS**: 2 allocation(s), $160 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_619`: **PASS**: 1 allocation(s), $80 allocated / $80 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_620`: **PASS**: 2 allocation(s), $105 allocated / $35 unallocated, 3 candidate metrics, 13 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_621`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_622`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_624`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 7 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_625`: **PASS**: 1 allocation(s), $128 allocated / $27 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_626`: **PASS**: 1 allocation(s), $160 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_627`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 11 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_628`: **PASS**: 2 allocation(s), $150 allocated / $10 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_629`: **PASS**: 1 allocation(s), $77 allocated / $78 unallocated, 2 candidate metrics, 10 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_631`: **PASS**: 2 allocation(s), $130 allocated / $0 unallocated, 3 candidate metrics, 14 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_632`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_634`: **PASS**: 1 allocation(s), $155 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_635`: **PASS**: 1 allocation(s), $130 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_638`: **PASS**: 1 allocation(s), $150 allocated / $0 unallocated, 2 candidate metrics, 12 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_639`: **WARN**: no allocation; full image shows another store address and no crop/alternate artwork is approved
+- `case_640`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_641`: **PASS**: 1 allocation(s), $120 allocated / $0 unallocated, 2 candidate metrics, 9 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_642`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass
+- `case_643`: **PASS**: 1 allocation(s), $140 allocated / $0 unallocated, 2 candidate metrics, 8 evidence refs; caps, secondary limit, budget and cutoff checks pass

@@ -1,8 +1,8 @@
 # NextDollar
 
-**NextDollar — evidence-backed campaign budget decisions**
+**NextDollar - evidence-backed campaign budget decisions**
 
-Solution for the HackerRank Orchestrate December-26 challenge “Are the Campaigns Working?”
+Built for HackerRank Orchestrate '26, the December-26 challenge “Are the Campaigns Working?”
 
 A deterministic, tool-based campaign-planning agent. It retrieves the
 campaign brief, case scopes, deliveries, outcome/secondary reports, ad
@@ -60,7 +60,7 @@ scored case with reasons) and `code/evaluation/usage_report.md`
 
 ## Architecture
 
-- `nextdollar/tools.py` — evidence retrieval tools: brief lookup,
+- `nextdollar/tools.py`: evidence retrieval tools: brief lookup,
   scopes, deliveries, latest outcome/secondary snapshots at the cutoff,
   current ad limits, A/B arms, video segments. Outcome and secondary rows
   are cumulative snapshots, so the latest qualifying report on or before
@@ -71,11 +71,11 @@ scored case with reasons) and `code/evaluation/usage_report.md`
   ad limit must be both reported and effective on or before `as_of`;
   a next-release limit effective after the cutoff does not authorize
   spend today.
-- `nextdollar/metrics.py` — candidate construction per eligible
+- `nextdollar/metrics.py`: candidate construction per eligible
   (scope, ad) pair, primary metric per objective
   (`cost_per_outcome`, `net_value`, `max_confirmed_outcomes`), secondary
   rate and limit check, binding cap (scope cap vs current ad limit).
-- `nextdollar/decision.py` — allocation. Base rule: rank
+- `nextdollar/decision.py`: allocation. Base rule: rank
   secondary-passing placements by primary efficiency and greedily fill to
   the binding cap. Request-stated special terms override it: full-budget
   reservations priced by signed finance terms, indivisible signed blocks,
@@ -89,17 +89,17 @@ scored case with reasons) and `code/evaluation/usage_report.md`
   signed trafficking-handoff conditions for go-live variants, and
   signed placement sign-offs (artwork, copy, CTA and format) that clear
   only one supplied unit for a slot.
-- `nextdollar/creative.py` — completed A/B findings pooled only over
+- `nextdollar/creative.py`: completed A/B findings pooled only over
   eligible-scope arm deliveries, proposed tests with decision rules and
   budget/deadline feasibility, draft-question tests, peer-inspired ideas
   (borrowed only as tests, never as benchmarks), signed crop
   recommendations, and creative recommendations grounded in copy or the
   strongest video segment.
-- `nextdollar/agent.py` — plan assembly: allocations, decision
+- `nextdollar/agent.py`: plan assembly: allocations, decision
   metrics for every candidate considered, evidence references to the
   exact records relied on, and a rationale naming the funded placements,
   exclusions, pending results and unallocated balance.
-- `evaluation/main.py` — independent evaluator: header/coverage, budget
+- `evaluation/main.py`: independent evaluator: header/coverage, budget
   reconciliation, eligibility and caps, secondary limit, metrics
   recomputed from source reports, evidence existence and cutoff,
   creative/comparison structure.
@@ -142,3 +142,5 @@ for identical inputs. See `evaluation/usage_report.md`.
   benchmark; peer creative ideas are only suggested as tests.
 - Secondary results still pending at the cutoff block funding unless the
   request itself bounds the worst case inside the limit.
+
+Built by [Abdul Hayy Khan](https://abdulhayykhan.dev) for HackerRank Orchestrate '26.
